@@ -1,0 +1,112 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CoinDCX 15M Crypto Scanner</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+<header>
+  <div>
+    <h1>COINDCX 15M SCANNER</h1>
+    <p>Live Futures Market · BUY / SELL</p>
+  </div>
+  <span class="online">LIVE DATA</span>
+</header>
+
+<section class="panel">
+  <div class="controls">
+    <button id="scanBtn">SCAN ALL COINS</button>
+    <button id="stopBtn" class="stop">STOP</button>
+
+    <select id="refresh">
+      <option value="0">Manual Scan</option>
+      <option value="5">Every 5 Minutes</option>
+      <option value="15">Every 15 Minutes</option>
+    </select>
+  </div>
+
+  <div class="stats">
+    <div><small>Available Coins</small><b id="total">—</b></div>
+    <div><small>Scanned</small><b id="done">0</b></div>
+    <div><small>Best Score</small><b id="bestScore">—</b></div>
+    <div><small>Last Scan</small><b id="lastScan">—</b></div>
+  </div>
+
+  <div class="progress">
+    <div id="progressBar"></div>
+  </div>
+
+  <p id="status">Click SCAN ALL COINS to begin.</p>
+</section>
+
+<section class="panel">
+  <h2>BEST AVAILABLE SETUP</h2>
+
+  <div class="mainSignal">
+    <div>
+      <h1 id="coin">—</h1>
+      <h1 id="side">—</h1>
+      <p id="reason">Waiting for scan...</p>
+    </div>
+    <div>
+      <small>Technical Score</small>
+      <h1 id="score">—</h1>
+    </div>
+  </div>
+
+  <div class="details">
+    <div><small>ENTRY</small><b id="entry">—</b></div>
+    <div><small>STOP LOSS</small><b id="sl">—</b></div>
+    <div><small>TARGET</small><b id="target">—</b></div>
+    <div><small>RISK / REWARD</small><b>1 : 1.8</b></div>
+    <div><small>RSI</small><b id="rsi">—</b></div>
+    <div><small>ATR</small><b id="atr">—</b></div>
+    <div><small>VOLUME RATIO</small><b id="volume">—</b></div>
+    <div><small>BACKTEST WIN RATE</small><b id="backtest">—</b></div>
+  </div>
+
+  <p id="quality" class="warning">
+    Best available candidate is not necessarily a high-confidence trade.
+  </p>
+</section>
+
+<section class="panel">
+  <h2>RANKED COINS</h2>
+  <div class="tableWrap">
+    <table>
+      <thead>
+        <tr>
+          <th>COIN</th>
+          <th>SIDE</th>
+          <th>SCORE</th>
+          <th>ENTRY</th>
+          <th>SL</th>
+          <th>TARGET</th>
+          <th>RSI</th>
+          <th>BACKTEST</th>
+        </tr>
+      </thead>
+      <tbody id="results">
+        <tr><td colspan="8">No scan yet</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<footer>
+  15-minute futures scanner. Signals are analytical estimates, not guaranteed
+  returns. Backtests are historical simulations and do not guarantee future
+  performance. Always verify prices and use paper trading first.
+</footer>
+
+</div>
+
+<script src="scanner.js"></script>
+</body>
+</html>
