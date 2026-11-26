@@ -1,0 +1,16 @@
+
+{
+  "name": "coindcx-15m-crypto-scanner",
+  "version": "1.0.0",
+  "description": "CoinDCX 15-minute futures BUY SELL scanner",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
